@@ -1,0 +1,15 @@
+.vscode
+motion
+trash
+grids
+images
+models
+output
+wallpaper
+bin
+oldcode.txt
+findings.md
+observations.md
+plots
+*.ps1
+web

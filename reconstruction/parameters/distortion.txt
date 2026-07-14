@@ -1,0 +1,5 @@
+8 sin
+16 tanh
+32 sin
+64 tanh
+sigmoid

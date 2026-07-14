@@ -1,0 +1,3 @@
+256 tanh
+64 sin
+sigmoid

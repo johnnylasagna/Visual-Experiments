@@ -1,0 +1,5 @@
+64 sin
+32 sin
+16 sin
+8 sin
+sigmoid

@@ -1,0 +1,5 @@
+64 tanh 
+64 tanh 
+64 tanh 
+64 tanh
+sigmoid
